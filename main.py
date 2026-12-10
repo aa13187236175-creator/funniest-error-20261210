@@ -8,7 +8,7 @@ import os
 
 LINE = (
     "Error 404: matching sock not found — the dryer has promoted "
-    "the survivor to a single-parent household."
+    "the survivor to single parent of the sock drawer."
 )
 
 
